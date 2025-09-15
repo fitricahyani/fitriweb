@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>company profil</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.2/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Navbar Start -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-lg fixed-top">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="index.html">
+      <img src="image/logo.jpg" alt="Logo SMKN 4" width="40" height="40" class="rounded-circle shadow-sm me-2" />
+      <span>SMK N 4 TASIKMALAYA</span>
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText"
+      aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarText">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        
+       <li class="nav-item"><a class="nav-link active" href="index.html">Beranda</a></li>
+
+
+        <!-- Dropdown Profil -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="profilDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Profil
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="profilDropdown">
+            <li><a class="dropdown-item" href="identitas.html">Identitas Sekolah</a></li>
+            <li><a class="dropdown-item" href="sejarah.html">Sejarah</a></li>
+            <li><a class="dropdown-item" href="visimisi.html">Visi & Misi</a></li>
+            <li><a class="dropdown-item" href="kepsek1.html">Kepala Sekolah</a></li>
+            <li><a class="dropdown-item" href="guru-staf.html">Guru & Staf</a></li>
+          </ul>
+        </li>
+
+        <!-- Dropdown Ekstrakurikuler -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="ekstraDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Ekstrakurikuler
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="ekstraDropdown">
+            <li><a class="dropdown-item" href="ekstrakurikuler.html#pramuka">Pramuka</a></li>
+            <li><a class="dropdown-item" href="ekstrakurikuler.html#basket">Basket</a></li>
+            <li><a class="dropdown-item" href="ekstrakurikuler.html#pmr">PMR</a></li>
+            <li><a class="dropdown-item" href="ekstrakurikuler.html#tari">Seni Tari</a></li>
+            <li><a class="dropdown-item" href="ekstrakurikuler.html#musik">Musik</a></li>
+          </ul>
+        </li>
+
+        <!-- Dropdown Jurusan -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="jurusanDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Jurusan
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="jurusanDropdown">
+            <li><a class="dropdown-item" href="jurusan.html#pplg">PPLG</a></li>
+            <li><a class="dropdown-item" href="jurusan.html#tkj">Teknik Komputer & Jaringan</a></li>
+            <li><a class="dropdown-item" href="jurusan.html#mm">Multimedia</a></li>
+            <li><a class="dropdown-item" href="jurusan.html#ph">Perhotelan</a></li>
+          </ul>
+        </li>
+
+        <!-- Dropdown Kontak -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="kontakDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Kontak
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="kontakDropdown">
+            <li><a class="dropdown-item" href="tel:+6285973783341">Telepon</a></li>
+            <li><a class="dropdown-item" href="mailto:info@smkn4tsm.sch.id">Email</a></li>
+            <li><a class="dropdown-item" href="https://facebook.com/smkn4tsm" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a class="dropdown-item" href="https://instagram.com/smkn4tsm" target="_blank" rel="noopener">Instagram</a></li>
+          </ul>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+<!-- Navbar End -->
+
+
+
+<!-- Bootstrap JS bundle sudah termasuk Popper.js dan meng-handle dropdown -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+
+<!-- Bootstrap JS bundle sudah termasuk Popper.js dan meng-handle dropdown -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+
+
+
+
+  <!-- Beranda -->
+  <div class="container-fluid banner" id="beranda">
+    <div class="container text-center pt-5 mt-5">
+      <h3 class="display-4"></h3>
+    </div>
+  </div>
+
+  <!-- Statistik Sekolah -->
+  <section class="container my-5">
+    <div class="row g-4 text-center">
+      <div class="col-md-3">
+        <div class="stat-card">
+          <i class="fas fa-user-tie"></i>
+          <h4>82 Orang</h4>
+          <p>Guru / Pendidik</p>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="stat-card">
+          <i class="fas fa-users"></i>
+          <h4>1500 Orang</h4>
+          <p>Siswa</p>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="stat-card">
+          <i class="fas fa-id-card"></i>
+          <h4>10 Orang</h4>
+          <p>Staf TU</p>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="stat-card">
+          <i class="fas fa-lightbulb"></i>
+          <h4>18</h4>
+          <p>Ekstrakurikuler</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sambutan Kepala Sekolah -->
+  <section class="container my-5" id="profil">
+    <div class="row align-items-center">
+      <div class="col-md-4 text-center mb-4 mb-md-0">
+        <div class="bg-primary p-3 rounded shadow">
+          <img src="image/potokep.jpg" alt="Kepala Sekolah" class="img-fluid rounded" style="max-height: 300px;" />
+        </div>
+      </div>
+      <div class="col-md-8">
+        <h3 class="text-primary">Sambutan</h3>
+        <h2 class="fw-bold">Kepala Sekolah</h2>
+        <h4 class="mb-3">Kurniawan S.Pd, M.Pd</h4>
+        <p>Assalamualaikum Warahmatullahi Wabarakatuh</p>
+        <p>
+          Segala puji dan syukur kita panjatkan kehadirat Allah SWT, semoga kita semua ada dalam lindungan-Nya. Dan atas
+          perkenan-Nya pula kami dapat menghadirkan website SMK Negeri 4 Tasikmalaya ini. Kami berharap dengan adanya
+          website di SMK Negeri 4 Tasikmalaya ini para pengunjung dapat mengenal lebih jauh tentang sekolah kami sehingga
+          dapat mempererat tali silaturrahmi antara sekolah dengan masyarakat demi kemajuan kita bersama. Tiada gading yang
+          tak retak, website kami ini masih dalam proses pengembangan, masih banyak kekurangan yang harus kami perbaiki.
+          Kritik dan sarannya yang membangun sangat kami harapkan untuk pengembangan ke depan. Akhirnya, saya mengucapkan
+          terima kasih yang sebesar-besarnya kepada semua pihak yang tidak dapat disebutkan satu-satu segala bantuan dan
+          persatu atas fasilitasnya yang telah diberikan semoga semua yang kita lakukan bermanfaat bagi masyarakat.
+        </p>
+        Wassalamua'laikum Warahmatullahi Wabarakatuh.
+
+        <!-- Penutup Sambutan -->
+        <div class="container my-4">
+          <div class="text-start">
+            <p class="mb-1">Hormat kami,</p>
+            <p class="mb-1 fw-bold" style="color: #7aafec;">SMKN 4 TASIKMALAYA</p>
+            <p class="fw-bold" style="color: #74a7e2;">Kurniawan, S.Pd, M.Pd</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- Berita Terbaru -->
+<section class="container my-5" id="berita">
+  <div class="text-center mb-4">
+    <h2 class="fw-bold">Berita <span class="text-primary">Terbaru</span></h2>
+    <p class="text-muted">Berita terbaru, cerita inspiratif dan informasi terkini seputar kegiatan serta prestasi sekolah kami.</p>
+  </div>
+
+  <!-- Berita Terbaru -->
+<section class="container my-5" id="berita">
+  <div class="text-start mb-4">
+    <h2 class="fw-bold" style="color: #0a2c73;">Berita <span style="color: #00aaff;">Terbaru</span></h2>
+    <p class="text-muted">Berita terbaru, cerita inspiratif dan informasi terkini seputar kegiatan serta prestasi sekolah kami.</p>
+  </div>
+
+  <div class="row g-4">
+    <!-- Card 1 -->
+    <div class="col-md-6">
+      <div class="card border-0 shadow-sm rounded-4 h-100">
+        <img src="image/beritaiduka.jpg" class="card-img-top rounded-top-4" alt="Kegiatan IDUKA">
+        <div class="card-body">
+          <small class="text-muted d-block mb-2 text-end">Kamis, 12 Okt 2023</small>
+          <h5 class="card-title fw-semibold">SMKN 4 Tasikmalaya Koneksikan Iduka dengan Pencari Kerja</h5>
+          <a href="#" class="text-primary mt-3 d-inline-flex align-items-center text-decoration-none">
+            Baca Selengkapnya
+            <span class="ms-2">&#8594;</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="col-md-6">
+      <div class="card border-0 shadow-sm rounded-4 h-100">
+        <img src="image/expo.jpg" class="card-img-top rounded-top-4" alt="Expo Creanova">
+        <div class="card-body">
+          <small class="text-muted d-block mb-2 text-end">Senin, 27 Feb 2023</small>
+          <h5 class="card-title fw-semibold">Siswa SMKN 4 Tasikmalaya Adu Inovasi dan Kreativitas di Expo Creanova</h5>
+          <a href="#" class="text-primary mt-3 d-inline-flex align-items-center text-decoration-none">
+            Baca Selengkapnya
+            <span class="ms-2">&#8594;</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Tombol "Berita Lainnya" -->
+  <div class="text-center mt-5">
+    <a href="#" class="btn btn-primary px-4 py-2 rounded-pill">Berita Lainnya</a>
+  </div>
+</section>
+
+   
+
+
+  
+
+  <!-- Footer -->
+  <div class="footer">
+    <div>
+      <h3>Kontak</h3>
+      <p>+(62)85973783341</p>
+      <p>info@smkn4tsm.sch.id</p>
+    </div>
+    <div>
+      <h3>Alamat</h3>
+      <p>Jalan Depok RT 02 RW 05</p>
+    </div>
+    <div>
+      <h3>Ikuti Kami</h3>
+      <p>
+        <a href="#">Facebook</a>
+        <a href="#">Instagram</a>
+      </p>
+    </div>
+  </div>
+
+  <!-- ✅ Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-GSgVGZjTxv5fuDlNGB9h91B9mwFqqfmpm4bOyPRs1B6hOeXU4X1KH2aZQg9woVON" crossorigin="anonymous"></script>
+
+  <!-- Script agar dropdown langsung muncul saat klik -->
+  <script>
+    // Cari semua dropdown-toggle di navbar
+    document.querySelectorAll('.nav-item.dropdown > a.nav-link.dropdown-toggle').forEach(dropdownToggle => {
+      dropdownToggle.addEventListener('click', function (e) {
+        e.preventDefault(); // cegah default scroll ke atas
+        const parent = this.parentElement;
+        const bsDropdown = bootstrap.Dropdown.getOrCreateInstance(this);
+
+        if (parent.classList.contains('show')) {
+          bsDropdown.hide();
+        } else {
+          // tutup dropdown lain dulu supaya gak numpuk
+          document.querySelectorAll('.nav-item.dropdown.show').forEach(openDropdown => {
+            if (openDropdown !== parent) {
+              bootstrap.Dropdown.getInstance(openDropdown.querySelector('.dropdown-toggle')).hide();
+            }
+          });
+          bsDropdown.show();
+        }
+      });
+    });
+
+    // Klik di luar dropdown untuk menutup semua dropdown yang terbuka
+    document.addEventListener('click', function (e) {
+      if (!e.target.closest('.nav-item.dropdown')) {
+        document.querySelectorAll('.nav-item.dropdown.show').forEach(openDropdown => {
+          bootstrap.Dropdown.getInstance(openDropdown.querySelector('.dropdown-toggle')).hide();
+        });
+      }
+    });
+  </script>
+</body>
+
+</html>

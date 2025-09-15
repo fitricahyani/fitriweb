@@ -1,0 +1,93 @@
+.banner {
+    background: url("image/smk4.jpg")
+     no-repeat center center;
+     background-size: cover ;
+     padding-top: 20%;
+     padding-bottom: 20%;
+     color: #fff ;
+}
+
+.lingkaran {
+    display: inline-block;
+    border-radius: 50%;
+    widh: 150px;
+    margin: auto;
+    height: 150px;
+    color: #fff;
+    background-color: #dc4545;
+}
+
+.lingkaran i{
+    position: relative;
+    top: 30px;
+
+}
+
+.col-md-4 .card .card-img-top {
+  width: 400px;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+}
+
+.crop-img {
+    object-fit: cover;
+}
+
+.social{
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    color: #fff;
+    border-radius:  50%;
+    background-color: #333;
+    line-height: 40px;
+}
+
+.client {
+    height: auto;
+    max-height: 50px;
+}
+
+/* Statistik Card */
+.stat-card {
+  background-color: #6495dd;
+  color: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+.stat-card i {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-around;
+  background-color: #eef5fcee;
+  color: rgb(48, 41, 41);
+  padding: 20px 0;
+  font-family: Arial, sans-serif;
+}
+
+.footer > div {
+  text-align: center;
+}
+
+.footer > div h3 {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.footer > div p,
+.footer > div a {
+  margin: 5px 0;
+  color: rgb(32, 27, 27);
+  text-decoration: none;
+}
+
+.footer > div a {
+  margin: 0 10px;
+}
+
